@@ -1,0 +1,115 @@
+{
+  "hamill": {
+    "loaded": [
+      {
+        "family": "Schibsted Grotesk",
+        "weight": "400",
+        "status": "loaded"
+      },
+      {
+        "family": "Schibsted Grotesk",
+        "weight": "500",
+        "status": "loaded"
+      },
+      {
+        "family": "Schibsted Grotesk",
+        "weight": "600",
+        "status": "loaded"
+      },
+      {
+        "family": "Schibsted Grotesk",
+        "weight": "700",
+        "status": "loaded"
+      }
+    ],
+    "h1FontFamily": "\"Schibsted Grotesk\", sans-serif",
+    "checkSchibsted": [
+      [
+        400,
+        true
+      ],
+      [
+        500,
+        true
+      ],
+      [
+        600,
+        true
+      ],
+      [
+        700,
+        true
+      ]
+    ],
+    "checkGeist": [
+      [
+        400,
+        true
+      ],
+      [
+        500,
+        true
+      ],
+      [
+        600,
+        true
+      ]
+    ],
+    "widths": {
+      "schibsted700": 1658.55,
+      "geist600": 1666.72,
+      "dejavu700": 1936.53,
+      "dejavu600": 1936.53,
+      "liberation700": 1645.08
+    }
+  },
+  "adeptos": {
+    "loaded": [
+      {
+        "family": "Geist",
+        "weight": "100 900",
+        "status": "loaded"
+      }
+    ],
+    "h1FontFamily": "Geist, sans-serif",
+    "checkSchibsted": [
+      [
+        400,
+        true
+      ],
+      [
+        500,
+        true
+      ],
+      [
+        600,
+        true
+      ],
+      [
+        700,
+        true
+      ]
+    ],
+    "checkGeist": [
+      [
+        400,
+        true
+      ],
+      [
+        500,
+        true
+      ],
+      [
+        600,
+        true
+      ]
+    ],
+    "widths": {
+      "schibsted700": 1658.55,
+      "geist600": 1666.72,
+      "dejavu700": 1936.53,
+      "dejavu600": 1936.53,
+      "liberation700": 1645.08
+    }
+  }
+}
